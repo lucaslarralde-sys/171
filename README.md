@@ -1,25 +1,21 @@
-# Ecowatt — Opción AZUL v3 (flat)
+# Ecowatt — Opción AZUL v3 (Flat, corregida)
 
-Sitio estático (sin build) listo para GitHub/Netlify.
-Cambios clave:
-- Texto sobre bandas de color (azul / gris claro / verde / gris claro / azul).
-- Fotos sobre fondo blanco.
-- Galería: 1 imagen principal + 3 miniaturas; hover/click en miniatura → pasa a principal.
-- Partners debajo de las áreas y antes del contacto.
-- Contacto en banda azul.
-- Encabezado blanco con logo Ecowatt.
-
-## Cargar tus archivos (mantener nombres y rutas)
-- Logo Ecowatt → `public/assets/logo/logo-ecowatt.png` (ya incluido).
-- Video (Hero) → `public/assets/video/Hero.mp4` (subilo vos).
-- Partners (PNG) → `public/assets/partners/` (ya incluidos y enlazados).
-- Fotos por área (nombres exactos `1.jpg`, `2.jpg`, `3.jpg`, `4.jpg`):
+Esta versión incluye TODAS las carpetas necesarias para que solo subas:
+- Video: `public/assets/video/Hero.mp4`  ← **requerida**
+- Imágenes por área (1.jpg..4.jpg) en:
   - `public/assets/images/aguas/`
   - `public/assets/images/efluentes-urbanos/`
   - `public/assets/images/efluentes-industriales/`
   - `public/assets/images/aire/`
   - `public/assets/images/equipos/`
 
-## Netlify
+También incluye:
+- Logo Ecowatt ya colocado (`public/assets/logo/logo-ecowatt.png`)
+- Logos de partners con links reales (carpeta `public/assets/partners/`)
+- Encabezado blanco
+- Bandas alternadas (azul / gris / verde / gris / azul) con texto sobre color y fotos sobre blanco
+- Galería: 1 imagen principal + 3 miniaturas (hover/click cambia principal)
+
+## Deploy Netlify (flat)
 - Build command: (vacío)
 - Publish directory: `/` (raíz)

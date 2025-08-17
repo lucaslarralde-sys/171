@@ -1,10 +1,8 @@
 
 (function () {
-  // Gallery swap
   document.querySelectorAll('.gallery').forEach(gal => {
     const main = gal.querySelector('.main-photo img');
     const thumbs = [...gal.querySelectorAll('.thumbs img')];
-    const srcs = thumbs.map(t => t.getAttribute('src'));
     function setMain(src){ main.setAttribute('src', src); }
     if (!main.getAttribute('src') && thumbs[0]) setMain(thumbs[0].getAttribute('src'));
     thumbs.forEach(t => {
@@ -12,7 +10,5 @@
       t.addEventListener('click', ()=> setMain(t.getAttribute('src')));
     });
   });
-
-  // Footer year
-  const y = document.getElementById('y'); if (y) y.textContent = new Date().getFullYear();
+  const y=document.getElementById('y'); if(y) y.textContent=new Date().getFullYear();
 })();
