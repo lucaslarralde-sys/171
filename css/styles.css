@@ -2,7 +2,7 @@
 :root{--blue:#0a5ea8;--green:#19965c;--gray:#eef2f5;--text:#1f2d38;--muted:#5a6b79;--container:1200px}
 *{box-sizing:border-box}html,body{margin:0;padding:0}
 body{font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;color:var(--text);background:#fff}
-img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
 .container{max-width:var(--container);margin:0 auto;padding:0 20px}
 .site-header{background:#fff;border-bottom:1px solid #eef2f5;position:sticky;top:0;z-index:50}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:72px}

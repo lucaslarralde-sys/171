@@ -1,21 +1,20 @@
-# Ecowatt — Opción AZUL v3 (Flat, corregida)
+# Ecowatt — Opción AZUL v3 (Flat, FIX2)
 
-Esta versión incluye TODAS las carpetas necesarias para que solo subas:
-- Video: `public/assets/video/Hero.mp4`  ← **requerida**
-- Imágenes por área (1.jpg..4.jpg) en:
+✅ Carpeta del video incluida y ruta unificada en minúsculas.
+
+## Dónde cargar tus archivos
+- **Video hero** → `public/assets/video/hero.mp4`  ← *minúsculas*
+- **Logo Ecowatt** → `public/assets/logo/logo-ecowatt.png` (incluido si estaba disponible)
+- **Partners (PNG)** → `public/assets/partners/` (incluidos si estaban disponibles)
+- **Fotos de cada área** (nombres exactos `1.jpg`, `2.jpg`, `3.jpg`, `4.jpg`):
   - `public/assets/images/aguas/`
   - `public/assets/images/efluentes-urbanos/`
   - `public/assets/images/efluentes-industriales/`
   - `public/assets/images/aire/`
   - `public/assets/images/equipos/`
 
-También incluye:
-- Logo Ecowatt ya colocado (`public/assets/logo/logo-ecowatt.png`)
-- Logos de partners con links reales (carpeta `public/assets/partners/`)
-- Encabezado blanco
-- Bandas alternadas (azul / gris / verde / gris / azul) con texto sobre color y fotos sobre blanco
-- Galería: 1 imagen principal + 3 miniaturas (hover/click cambia principal)
+## Netlify
+- Build command: *(vacío)*
+- Publish directory: `/`
 
-## Deploy Netlify (flat)
-- Build command: (vacío)
-- Publish directory: `/` (raíz)
+Si el video no se ve, revisá que la ruta y el nombre sean exactamente: `public/assets/video/hero.mp4`.
